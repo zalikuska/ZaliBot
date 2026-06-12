@@ -1,0 +1,13 @@
+node_modules
+.tools
+dist
+.env
+*.log
+tmp
+tts
+__MACOSX
+*.DS_Store
+._*
+*.mp3
+*.wav
+*.webm
